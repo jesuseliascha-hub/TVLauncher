@@ -22,11 +22,11 @@ jobs:
         with:
           gradle-version: '8.7'
 
-     - name: Compilar APK Release
-    run: gradle assembleRelease
+      - name: Compilar APK Release
+        run: gradle assembleRelease
 
-  - name: Subir APK listo
-    uses: actions/upload-artifact@v4
-    with:
-      name: TVLauncher-Release-APK
-      path: app/build/outputs/apk/release/app-release.apk
+      - name: Subir APK listo
+        uses: actions/upload-artifact@v4
+        with:
+          name: TVLauncher-Release-APK
+          path: app/build/outputs/apk/release/app-release.apk
